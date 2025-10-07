@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+lxml
+sqlalchemy
+python-dotenv
+pymysql
+#facebook-sdk
